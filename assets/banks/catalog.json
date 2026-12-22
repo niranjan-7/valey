@@ -1,0 +1,671 @@
+{
+ "version": 1,
+ "regions": {
+  "india": [
+   {
+    "id": "in-hdfc",
+    "name": "HDFC Bank",
+    "short": "HDFC",
+    "color": "#1E3A8A",
+    "networks": [
+     "visa",
+     "mastercard",
+     "rupay",
+     "diners"
+    ],
+    "top": true
+   },
+   {
+    "id": "in-sbi-card",
+    "name": "SBI Card",
+    "short": "SBI",
+    "color": "#1D4ED8",
+    "networks": [
+     "visa",
+     "mastercard",
+     "rupay"
+    ],
+    "top": true
+   },
+   {
+    "id": "in-icici",
+    "name": "ICICI Bank",
+    "short": "ICICI",
+    "color": "#C2410C",
+    "networks": [
+     "visa",
+     "mastercard",
+     "amex",
+     "rupay"
+    ],
+    "top": true
+   },
+   {
+    "id": "in-axis",
+    "name": "Axis Bank",
+    "short": "Axis",
+    "color": "#831843",
+    "networks": [
+     "visa",
+     "mastercard",
+     "rupay",
+     "amex"
+    ],
+    "top": true
+   },
+   {
+    "id": "in-idfc",
+    "name": "IDFC FIRST Bank",
+    "short": "IDFC FIRST",
+    "color": "#9F1239",
+    "networks": [
+     "visa",
+     "mastercard",
+     "rupay"
+    ],
+    "top": true
+   },
+   {
+    "id": "in-kotak",
+    "name": "Kotak Mahindra Bank",
+    "short": "Kotak",
+    "color": "#B91C1C",
+    "networks": [
+     "visa",
+     "mastercard",
+     "rupay"
+    ],
+    "top": true
+   },
+   {
+    "id": "in-indusind",
+    "name": "IndusInd Bank",
+    "short": "IndusInd",
+    "color": "#7F1D1D",
+    "networks": [
+     "visa",
+     "mastercard",
+     "rupay"
+    ],
+    "top": false
+   },
+   {
+    "id": "in-amex",
+    "name": "American Express",
+    "short": "Amex",
+    "color": "#0E7490",
+    "networks": [
+     "amex"
+    ],
+    "top": false
+   },
+   {
+    "id": "in-rbl",
+    "name": "RBL Bank",
+    "short": "RBL",
+    "color": "#1E40AF",
+    "networks": [
+     "visa",
+     "mastercard",
+     "rupay"
+    ],
+    "top": false
+   },
+   {
+    "id": "in-yes",
+    "name": "Yes Bank",
+    "short": "Yes",
+    "color": "#1D4ED8",
+    "networks": [
+     "visa",
+     "mastercard",
+     "rupay"
+    ],
+    "top": false
+   },
+   {
+    "id": "in-au",
+    "name": "AU Small Finance Bank",
+    "short": "AU",
+    "color": "#C2410C",
+    "networks": [
+     "visa",
+     "rupay"
+    ],
+    "top": false
+   },
+   {
+    "id": "in-bobcard",
+    "name": "BOBCARD (Bank of Baroda)",
+    "short": "BOB",
+    "color": "#EA580C",
+    "networks": [
+     "visa",
+     "mastercard",
+     "rupay"
+    ],
+    "top": false
+   },
+   {
+    "id": "in-sc",
+    "name": "Standard Chartered",
+    "short": "SC",
+    "color": "#0F766E",
+    "networks": [
+     "visa",
+     "mastercard"
+    ],
+    "top": false
+   },
+   {
+    "id": "in-hsbc",
+    "name": "HSBC",
+    "short": "HSBC",
+    "color": "#B91C1C",
+    "networks": [
+     "visa",
+     "mastercard"
+    ],
+    "top": false
+   },
+   {
+    "id": "in-federal",
+    "name": "Federal Bank",
+    "short": "Federal",
+    "color": "#1D4ED8",
+    "networks": [
+     "visa",
+     "mastercard",
+     "rupay"
+    ],
+    "top": false
+   },
+   {
+    "id": "in-dbs",
+    "name": "DBS Bank",
+    "short": "DBS",
+    "color": "#B91C1C",
+    "networks": [
+     "visa",
+     "mastercard"
+    ],
+    "top": false
+   },
+   {
+    "id": "in-pnb",
+    "name": "Punjab National Bank",
+    "short": "PNB",
+    "color": "#9A3412",
+    "networks": [
+     "visa",
+     "rupay"
+    ],
+    "top": false
+   },
+   {
+    "id": "in-canara",
+    "name": "Canara Bank",
+    "short": "Canara",
+    "color": "#0369A1",
+    "networks": [
+     "visa",
+     "mastercard",
+     "rupay"
+    ],
+    "top": false
+   },
+   {
+    "id": "in-union",
+    "name": "Union Bank of India",
+    "short": "Union",
+    "color": "#B91C1C",
+    "networks": [
+     "visa",
+     "rupay"
+    ],
+    "top": false
+   },
+   {
+    "id": "in-idbi",
+    "name": "IDBI Bank",
+    "short": "IDBI",
+    "color": "#047857",
+    "networks": [
+     "visa",
+     "rupay"
+    ],
+    "top": false
+   },
+   {
+    "id": "in-boi",
+    "name": "Bank of India",
+    "short": "BOI",
+    "color": "#1D4ED8",
+    "networks": [
+     "visa",
+     "rupay"
+    ],
+    "top": false
+   },
+   {
+    "id": "in-indian",
+    "name": "Indian Bank",
+    "short": "Indian",
+    "color": "#1E3A8A",
+    "networks": [
+     "visa",
+     "rupay"
+    ],
+    "top": false
+   },
+   {
+    "id": "in-sib",
+    "name": "South Indian Bank",
+    "short": "SIB",
+    "color": "#1E3A8A",
+    "networks": [
+     "visa",
+     "rupay"
+    ],
+    "top": false
+   },
+   {
+    "id": "in-kvb",
+    "name": "Karur Vysya Bank",
+    "short": "KVB",
+    "color": "#7C2D12",
+    "networks": [
+     "visa",
+     "rupay"
+    ],
+    "top": false
+   }
+  ],
+  "unitedStates": [
+   {
+    "id": "us-chase",
+    "name": "Chase",
+    "short": "Chase",
+    "color": "#0A2540",
+    "networks": [
+     "visa",
+     "mastercard"
+    ],
+    "top": true
+   },
+   {
+    "id": "us-amex",
+    "name": "American Express",
+    "short": "Amex",
+    "color": "#0E7490",
+    "networks": [
+     "amex"
+    ],
+    "top": true
+   },
+   {
+    "id": "us-capone",
+    "name": "Capital One",
+    "short": "Capital One",
+    "color": "#9F1239",
+    "networks": [
+     "visa",
+     "mastercard"
+    ],
+    "top": true
+   },
+   {
+    "id": "us-citi",
+    "name": "Citi",
+    "short": "Citi",
+    "color": "#1D4ED8",
+    "networks": [
+     "visa",
+     "mastercard",
+     "amex"
+    ],
+    "top": true
+   },
+   {
+    "id": "us-boa",
+    "name": "Bank of America",
+    "short": "BofA",
+    "color": "#B91C1C",
+    "networks": [
+     "visa",
+     "mastercard"
+    ],
+    "top": true
+   },
+   {
+    "id": "us-wells",
+    "name": "Wells Fargo",
+    "short": "Wells Fargo",
+    "color": "#B91C1C",
+    "networks": [
+     "visa",
+     "mastercard"
+    ],
+    "top": true
+   },
+   {
+    "id": "us-discover",
+    "name": "Discover",
+    "short": "Discover",
+    "color": "#C2410C",
+    "networks": [
+     "discover"
+    ],
+    "top": false
+   },
+   {
+    "id": "us-usbank",
+    "name": "U.S. Bank",
+    "short": "US Bank",
+    "color": "#1E3A8A",
+    "networks": [
+     "visa",
+     "mastercard",
+     "amex"
+    ],
+    "top": false
+   },
+   {
+    "id": "us-barclays",
+    "name": "Barclays US",
+    "short": "Barclays",
+    "color": "#0369A1",
+    "networks": [
+     "visa",
+     "mastercard"
+    ],
+    "top": false
+   },
+   {
+    "id": "us-synchrony",
+    "name": "Synchrony",
+    "short": "Synchrony",
+    "color": "#B45309",
+    "networks": [
+     "visa",
+     "mastercard"
+    ],
+    "top": false
+   },
+   {
+    "id": "us-apple",
+    "name": "Apple Card (Goldman Sachs)",
+    "short": "Apple",
+    "color": "#374151",
+    "networks": [
+     "mastercard"
+    ],
+    "top": false
+   }
+  ],
+  "unitedKingdom": [
+   {
+    "id": "uk-barclaycard",
+    "name": "Barclaycard",
+    "short": "Barclaycard",
+    "color": "#0369A1",
+    "networks": [
+     "visa",
+     "mastercard"
+    ],
+    "top": true
+   },
+   {
+    "id": "uk-lloyds",
+    "name": "Lloyds Bank",
+    "short": "Lloyds",
+    "color": "#047857",
+    "networks": [
+     "visa",
+     "mastercard"
+    ],
+    "top": true
+   },
+   {
+    "id": "uk-natwest",
+    "name": "NatWest",
+    "short": "NatWest",
+    "color": "#6D28D9",
+    "networks": [
+     "visa",
+     "mastercard"
+    ],
+    "top": true
+   },
+   {
+    "id": "uk-hsbc",
+    "name": "HSBC UK",
+    "short": "HSBC",
+    "color": "#B91C1C",
+    "networks": [
+     "visa",
+     "mastercard"
+    ],
+    "top": true
+   },
+   {
+    "id": "uk-santander",
+    "name": "Santander UK",
+    "short": "Santander",
+    "color": "#B91C1C",
+    "networks": [
+     "visa",
+     "mastercard"
+    ],
+    "top": true
+   },
+   {
+    "id": "uk-amex",
+    "name": "American Express",
+    "short": "Amex",
+    "color": "#0E7490",
+    "networks": [
+     "amex"
+    ],
+    "top": true
+   },
+   {
+    "id": "uk-halifax",
+    "name": "Halifax",
+    "short": "Halifax",
+    "color": "#1D4ED8",
+    "networks": [
+     "visa",
+     "mastercard"
+    ],
+    "top": false
+   },
+   {
+    "id": "uk-mbna",
+    "name": "MBNA",
+    "short": "MBNA",
+    "color": "#0F766E",
+    "networks": [
+     "visa",
+     "mastercard"
+    ],
+    "top": false
+   },
+   {
+    "id": "uk-monzo",
+    "name": "Monzo",
+    "short": "Monzo",
+    "color": "#BE185D",
+    "networks": [
+     "mastercard"
+    ],
+    "top": false
+   },
+   {
+    "id": "uk-starling",
+    "name": "Starling Bank",
+    "short": "Starling",
+    "color": "#6D28D9",
+    "networks": [
+     "mastercard"
+    ],
+    "top": false
+   },
+   {
+    "id": "uk-capone",
+    "name": "Capital One UK",
+    "short": "Capital One",
+    "color": "#9F1239",
+    "networks": [
+     "visa",
+     "mastercard"
+    ],
+    "top": false
+   }
+  ],
+  "europeanUnion": [
+   {
+    "id": "eu-bnp",
+    "name": "BNP Paribas",
+    "short": "BNP",
+    "color": "#047857",
+    "networks": [
+     "visa",
+     "mastercard"
+    ],
+    "top": true
+   },
+   {
+    "id": "eu-ing",
+    "name": "ING",
+    "short": "ING",
+    "color": "#C2410C",
+    "networks": [
+     "visa",
+     "mastercard"
+    ],
+    "top": true
+   },
+   {
+    "id": "eu-santander",
+    "name": "Santander",
+    "short": "Santander",
+    "color": "#B91C1C",
+    "networks": [
+     "visa",
+     "mastercard"
+    ],
+    "top": true
+   },
+   {
+    "id": "eu-deutsche",
+    "name": "Deutsche Bank",
+    "short": "Deutsche",
+    "color": "#1E3A8A",
+    "networks": [
+     "visa",
+     "mastercard"
+    ],
+    "top": true
+   },
+   {
+    "id": "eu-revolut",
+    "name": "Revolut",
+    "short": "Revolut",
+    "color": "#1D4ED8",
+    "networks": [
+     "visa",
+     "mastercard"
+    ],
+    "top": true
+   },
+   {
+    "id": "eu-n26",
+    "name": "N26",
+    "short": "N26",
+    "color": "#0F766E",
+    "networks": [
+     "mastercard"
+    ],
+    "top": true
+   },
+   {
+    "id": "eu-amex",
+    "name": "American Express",
+    "short": "Amex",
+    "color": "#0E7490",
+    "networks": [
+     "amex"
+    ],
+    "top": false
+   },
+   {
+    "id": "eu-commerz",
+    "name": "Commerzbank",
+    "short": "Commerz",
+    "color": "#CA8A04",
+    "networks": [
+     "visa",
+     "mastercard"
+    ],
+    "top": false
+   },
+   {
+    "id": "eu-sociale",
+    "name": "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale",
+    "short": "SocGen",
+    "color": "#B91C1C",
+    "networks": [
+     "visa",
+     "mastercard"
+    ],
+    "top": false
+   },
+   {
+    "id": "eu-caixa",
+    "name": "CaixaBank",
+    "short": "Caixa",
+    "color": "#1D4ED8",
+    "networks": [
+     "visa",
+     "mastercard"
+    ],
+    "top": false
+   }
+  ],
+  "global": [
+   {
+    "id": "us-chase",
+    "name": "Chase",
+    "short": "Chase",
+    "color": "#0A2540",
+    "networks": [
+     "visa",
+     "mastercard"
+    ],
+    "top": true
+   },
+   {
+    "id": "us-amex",
+    "name": "American Express",
+    "short": "Amex",
+    "color": "#0E7490",
+    "networks": [
+     "amex"
+    ],
+    "top": true
+   },
+   {
+    "id": "us-capone",
+    "name": "Capital One",
+    "short": "Capital One",
+    "color": "#9F1239",
+    "networks": [
+     "visa",
+     "mastercard"
+    ],
+    "top": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,83 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  FLUTTER_VERSION: "3.47.9"
+
+jobs:
+  test:
+    name: Analyze and test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+
+      # The database tests run the real SQLite engine on the build machine.
+      - name: Install SQLite
+        run: sudo apt-get update && sudo apt-get install -y libsqlite3-dev
+
+      - run: flutter pub get
+      - run: flutter analyze
+      - run: flutter test
+
+  build-apk:
+    name: Build APK (debug-signed, not for distribution)
+    needs: test
+    runs-on: ubuntu-latest
+    # A hung build used to run for an hour before GitHub cancelled it.
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+
+      - run: flutter pub get
+
+      # android/gradle.properties asks for an 8 GB heap, which suits a dev PC
+      # but not a 7 GB runner: the build runs out of memory and hangs.
+      # Later lines win, so these override it for CI only.
+      - name: Fit Gradle to the runner
+        run: |
+          {
+            echo "org.gradle.jvmargs=-Xmx3G -XX:MaxMetaspaceSize=1G"
+            echo "org.gradle.daemon=false"
+            echo "org.gradle.vfs.watch=false"
+          } >> android/gradle.properties
+
+      - run: flutter build apk --release --target-platform android-arm64
+
+      # Signed with the debug key because no release key is available here.
+      # Real releases come from the Release workflow.
+      # A convenience copy. The job proves the APK builds, so a full artifact
+      # storage quota must not fail it.
+      - uses: actions/upload-artifact@v7
+        continue-on-error: true
+        with:
+          name: valey-ci-build
+          path: build/app/outputs/flutter-apk/app-release.apk
+          retention-days: 3

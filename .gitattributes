@@ -1,0 +1,9 @@
+# Keep line endings consistent whatever the contributor's OS or git settings.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ttf binary
+*.otf binary
+*.jks binary

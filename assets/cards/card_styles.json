@@ -1,0 +1,411 @@
+{
+ "version": 1,
+ "styles": [
+  {
+   "bank": "in-hdfc",
+   "name": "Infinia Metal",
+   "primary": "#0B0F1A",
+   "accent": "#6B6455",
+   "network": "visa"
+  },
+  {
+   "bank": "in-hdfc",
+   "name": "Regalia Gold",
+   "primary": "#1E293B",
+   "accent": "#8A6A2E",
+   "network": "visa"
+  },
+  {
+   "bank": "in-hdfc",
+   "name": "Diners Club Black",
+   "primary": "#0A0A0A",
+   "accent": "#4B5563",
+   "network": "diners"
+  },
+  {
+   "bank": "in-hdfc",
+   "name": "Millennia",
+   "primary": "#1E3A8A",
+   "accent": "#38BDF8",
+   "network": "mastercard"
+  },
+  {
+   "bank": "in-hdfc",
+   "name": "Swiggy",
+   "primary": "#C2410C",
+   "accent": "#FDBA74",
+   "network": "mastercard"
+  },
+  {
+   "bank": "in-hdfc",
+   "name": "Tata Neu Infinity",
+   "primary": "#111827",
+   "accent": "#4C4570",
+   "network": "rupay"
+  },
+  {
+   "bank": "in-hdfc",
+   "name": "Freedom",
+   "primary": "#1E3A8A",
+   "accent": "#F87171",
+   "network": "visa"
+  },
+  {
+   "bank": "in-hdfc",
+   "name": "MoneyBack+",
+   "primary": "#0F766E",
+   "accent": "#5EEAD4",
+   "network": "mastercard"
+  },
+  {
+   "bank": "in-sbi-card",
+   "name": "Cashback",
+   "primary": "#0284C7",
+   "accent": "#0D9488",
+   "network": "visa"
+  },
+  {
+   "bank": "in-sbi-card",
+   "name": "SimplyCLICK",
+   "primary": "#1D4ED8",
+   "accent": "#93C5FD",
+   "network": "visa"
+  },
+  {
+   "bank": "in-sbi-card",
+   "name": "SimplySAVE",
+   "primary": "#0369A1",
+   "accent": "#7DD3FC",
+   "network": "visa"
+  },
+  {
+   "bank": "in-sbi-card",
+   "name": "Elite",
+   "primary": "#111827",
+   "accent": "#7A6A3A",
+   "network": "visa"
+  },
+  {
+   "bank": "in-sbi-card",
+   "name": "Prime",
+   "primary": "#7C2D12",
+   "accent": "#F59E0B",
+   "network": "visa"
+  },
+  {
+   "bank": "in-sbi-card",
+   "name": "BPCL Octane",
+   "primary": "#0B5FA5",
+   "accent": "#FACC15",
+   "network": "visa"
+  },
+  {
+   "bank": "in-sbi-card",
+   "name": "Air India Signature",
+   "primary": "#9F1239",
+   "accent": "#E5E7EB",
+   "network": "visa"
+  },
+  {
+   "bank": "in-icici",
+   "name": "Rubyx",
+   "primary": "#1C0A12",
+   "accent": "#9F1239",
+   "network": "mastercard"
+  },
+  {
+   "bank": "in-icici",
+   "name": "Sapphiro",
+   "primary": "#0B2447",
+   "accent": "#60A5FA",
+   "network": "mastercard"
+  },
+  {
+   "bank": "in-icici",
+   "name": "Emeralde Private Metal",
+   "primary": "#0F3D2E",
+   "accent": "#3F6B58",
+   "network": "visa"
+  },
+  {
+   "bank": "in-icici",
+   "name": "Amazon Pay",
+   "primary": "#0B0B0D",
+   "accent": "#4B5563",
+   "network": "visa"
+  },
+  {
+   "bank": "in-icici",
+   "name": "Coral",
+   "primary": "#C2410C",
+   "accent": "#FDBA74",
+   "network": "visa"
+  },
+  {
+   "bank": "in-icici",
+   "name": "Platinum Chip",
+   "primary": "#6B7280",
+   "accent": "#E5E7EB",
+   "network": "visa"
+  },
+  {
+   "bank": "in-icici",
+   "name": "MakeMyTrip",
+   "primary": "#B91C1C",
+   "accent": "#FCA5A5",
+   "network": "mastercard"
+  },
+  {
+   "bank": "in-axis",
+   "name": "Magnus",
+   "primary": "#831843",
+   "accent": "#F43F5E",
+   "network": "visa"
+  },
+  {
+   "bank": "in-axis",
+   "name": "Atlas",
+   "primary": "#1E3A8A",
+   "accent": "#93C5FD",
+   "network": "visa"
+  },
+  {
+   "bank": "in-axis",
+   "name": "Reserve",
+   "primary": "#111827",
+   "accent": "#4B5563",
+   "network": "visa"
+  },
+  {
+   "bank": "in-axis",
+   "name": "Flipkart",
+   "primary": "#1D4ED8",
+   "accent": "#FACC15",
+   "network": "mastercard"
+  },
+  {
+   "bank": "in-axis",
+   "name": "ACE",
+   "primary": "#0F766E",
+   "accent": "#99F6E4",
+   "network": "visa"
+  },
+  {
+   "bank": "in-axis",
+   "name": "Select",
+   "primary": "#7C1D3A",
+   "accent": "#FDA4AF",
+   "network": "visa"
+  },
+  {
+   "bank": "in-idfc",
+   "name": "Wealth",
+   "primary": "#7F1D1D",
+   "accent": "#FCA5A5",
+   "network": "visa"
+  },
+  {
+   "bank": "in-idfc",
+   "name": "Millennia",
+   "primary": "#9F1239",
+   "accent": "#FBBF24",
+   "network": "visa"
+  },
+  {
+   "bank": "in-idfc",
+   "name": "Select",
+   "primary": "#1F2937",
+   "accent": "#7F1D1D",
+   "network": "visa"
+  },
+  {
+   "bank": "in-kotak",
+   "name": "Royale Signature",
+   "primary": "#7F1D1D",
+   "accent": "#FCA5A5",
+   "network": "visa"
+  },
+  {
+   "bank": "in-kotak",
+   "name": "League Platinum",
+   "primary": "#475569",
+   "accent": "#E2E8F0",
+   "network": "visa"
+  },
+  {
+   "bank": "in-kotak",
+   "name": "Zen Signature",
+   "primary": "#111827",
+   "accent": "#7F1D3A",
+   "network": "visa"
+  },
+  {
+   "bank": "in-kotak",
+   "name": "Myntra",
+   "primary": "#BE185D",
+   "accent": "#F9A8D4",
+   "network": "visa"
+  },
+  {
+   "bank": "in-amex",
+   "name": "Platinum Travel",
+   "primary": "#334155",
+   "accent": "#CBD5E1",
+   "network": "amex"
+  },
+  {
+   "bank": "in-amex",
+   "name": "SmartEarn",
+   "primary": "#0E7490",
+   "accent": "#67E8F9",
+   "network": "amex"
+  },
+  {
+   "bank": "in-amex",
+   "name": "Membership Rewards",
+   "primary": "#0369A1",
+   "accent": "#BAE6FD",
+   "network": "amex"
+  },
+  {
+   "bank": "in-amex",
+   "name": "Gold",
+   "primary": "#856514",
+   "accent": "#FBBF24",
+   "network": "amex"
+  },
+  {
+   "bank": "us-amex",
+   "name": "Platinum",
+   "primary": "#334155",
+   "accent": "#CBD5E1",
+   "network": "amex"
+  },
+  {
+   "bank": "us-amex",
+   "name": "Gold",
+   "primary": "#856514",
+   "accent": "#FBBF24",
+   "network": "amex"
+  },
+  {
+   "bank": "us-amex",
+   "name": "Green",
+   "primary": "#166534",
+   "accent": "#86EFAC",
+   "network": "amex"
+  },
+  {
+   "bank": "in-indusind",
+   "name": "Legend",
+   "primary": "#1F2937",
+   "accent": "#7F1D1D",
+   "network": "visa"
+  },
+  {
+   "bank": "in-indusind",
+   "name": "Platinum Aura",
+   "primary": "#475569",
+   "accent": "#E2E8F0",
+   "network": "rupay"
+  },
+  {
+   "bank": "in-rbl",
+   "name": "Shoprite",
+   "primary": "#1E40AF",
+   "accent": "#FDE047",
+   "network": "mastercard"
+  },
+  {
+   "bank": "us-chase",
+   "name": "Sapphire Preferred",
+   "primary": "#0A2540",
+   "accent": "#38BDF8",
+   "network": "visa"
+  },
+  {
+   "bank": "us-chase",
+   "name": "Sapphire Reserve",
+   "primary": "#1E293B",
+   "accent": "#64748B",
+   "network": "visa"
+  },
+  {
+   "bank": "us-chase",
+   "name": "Freedom Unlimited",
+   "primary": "#1E3A8A",
+   "accent": "#60A5FA",
+   "network": "visa"
+  },
+  {
+   "bank": "us-capone",
+   "name": "Venture X",
+   "primary": "#111827",
+   "accent": "#4B5563",
+   "network": "visa"
+  },
+  {
+   "bank": "us-capone",
+   "name": "Quicksilver",
+   "primary": "#6B7280",
+   "accent": "#E5E7EB",
+   "network": "mastercard"
+  },
+  {
+   "bank": "us-citi",
+   "name": "Double Cash",
+   "primary": "#1D4ED8",
+   "accent": "#E5E7EB",
+   "network": "mastercard"
+  },
+  {
+   "bank": "us-citi",
+   "name": "Custom Cash",
+   "primary": "#0F172A",
+   "accent": "#2F6F95",
+   "network": "mastercard"
+  },
+  {
+   "bank": "us-boa",
+   "name": "Travel Rewards",
+   "primary": "#B91C1C",
+   "accent": "#E5E7EB",
+   "network": "visa"
+  },
+  {
+   "bank": "us-wells",
+   "name": "Active Cash",
+   "primary": "#B91C1C",
+   "accent": "#FBBF24",
+   "network": "visa"
+  },
+  {
+   "bank": "us-discover",
+   "name": "it",
+   "primary": "#C2410C",
+   "accent": "#FED7AA",
+   "network": "discover"
+  },
+  {
+   "bank": "us-apple",
+   "name": "Apple Card",
+   "primary": "#E2E8F0",
+   "accent": "#94A3B8",
+   "network": "mastercard"
+  },
+  {
+   "bank": "uk-barclaycard",
+   "name": "Platinum",
+   "primary": "#0369A1",
+   "accent": "#BAE6FD",
+   "network": "visa"
+  },
+  {
+   "bank": "uk-amex",
+   "name": "Preferred Rewards Gold",
+   "primary": "#856514",
+   "accent": "#FBBF24",
+   "network": "amex"
+  }
+ ]
+}
